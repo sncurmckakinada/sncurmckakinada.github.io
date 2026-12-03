@@ -163,7 +163,36 @@
     <div><strong>Special Newborn Care Unit (SNCU)</strong><small>Department of Paediatrics &amp; Neonatology · Rangaraya Medical College · Government General Hospital, Kakinada</small></div>
     <p>Department information website. Not an emergency service or a substitute for professional medical advice.</p>
     <small>© <span id="year"></span> · Website information subject to departmental approval and review.</small>
+    <div class="visitor-counter" aria-live="polite">
+      <span aria-hidden="true">👥</span>
+      <strong>Total website visits:</strong>
+      <span id="visitor-count">Loading counter…</span>
+    </div>
   </footer>
+
   <script src="script.js"></script>
+  <script>
+    (function () {
+      var timer = setInterval(function () {
+        if (window.goatcounter && typeof window.goatcounter.visit_count === "function") {
+          clearInterval(timer);
+          window.goatcounter.visit_count({
+            append: "#visitor-count",
+            path: "TOTAL",
+            no_branding: true
+          });
+        }
+      }, 100);
+      setTimeout(function () {
+        clearInterval(timer);
+        var counter = document.getElementById("visitor-count");
+        if (counter && counter.textContent === "Loading counter…") {
+          counter.textContent = "Counter temporarily unavailable";
+        }
+      }, 10000);
+    })();
+  </script>
+  <script data-goatcounter="https://sncurmckakinada.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
