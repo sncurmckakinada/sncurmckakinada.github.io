@@ -1,5 +1,9 @@
-SNCU single-banner correction
+SNCU wide homepage hero update
 
-This update removes the enlarged/blurred duplicate banner background and keeps only the original banner image, fully visible without cropping.
+Upload/replace these files in the root of the GitHub Pages repository:
+- index.html
+- styles.css
 
-Upload only styles.css to the root of the GitHub repository and replace the existing styles.css. Commit the change, wait for GitHub Pages deployment, then refresh with Ctrl+F5.
+Keep the existing department-banner.png and script.js unchanged.
+
+The updated hero layout places the SNCU heading and call-to-action above a full-width banner image, then places the GGH Kakinada institutional description and three highlights below it. The banner uses its natural aspect ratio (width: 100%; height: auto), so the full image remains visible without cropping or distortion.
