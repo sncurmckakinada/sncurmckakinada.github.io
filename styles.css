@@ -83,3 +83,33 @@
   .hero-image-frame{min-height:300px;height:100%;}
   .hero-image-frame img{height:100%;max-height:none;padding:12px;}
 }
+
+/* FINAL FIX: show only ONE SNCU banner image; remove the duplicate blurred background layer. */
+.hero-image-frame{
+  background-image:none !important;
+  background:#eaf4f8 !important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.hero-image-frame::before{
+  content:none !important;
+  display:none !important;
+}
+.hero-image-frame img{
+  position:relative;
+  z-index:1;
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:650px;
+  object-fit:contain !important;
+  object-position:center;
+  padding:18px;
+}
+@media(max-width:760px){
+  .hero-image-frame img{
+    max-height:none;
+    padding:12px;
+  }
+}
