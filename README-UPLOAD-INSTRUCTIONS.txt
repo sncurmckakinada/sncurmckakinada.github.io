@@ -26,3 +26,7 @@ Content safeguards:
 - The relevant pages show placeholders pending official verification and departmental approval.
 - No payment link or donation collection is enabled.
 - The existing GoatCounter site endpoint is retained for the public total visit counter.
+
+
+NAVIGATION SIZE UPDATE:
+The header navigation now uses the available horizontal space more evenly. Menu items have larger text and wider click areas. On smaller screens/tablets, the navigation switches to the responsive menu automatically. Replace styles.css when uploading this update.
