@@ -1,5 +1,4 @@
-SNCU website banner display fix
+SNCU banner label removal
 
-Upload styles.css to the root of your GitHub repository and replace the existing styles.css file.
-This update preserves the full 3:1 banner image instead of cropping it, on desktop and mobile.
-No other files need to be changed.
+Upload styles.css to the root of your GitHub repository, replacing the existing styles.css, then commit the change.
+This hides the floating white label over the banner while keeping the full banner image unchanged.
