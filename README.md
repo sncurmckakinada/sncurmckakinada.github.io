@@ -1,15 +1,18 @@
-# Special Newborn Care Unit (SNCU) — GGH Kakinada
+# SNCU GGH Kakinada — final navigation update
 
-A responsive static website for the Special Newborn Care Unit (SNCU), Government General Hospital, Kakinada. The SNCU is presented as the primary focus, with the Department of Paediatrics and Neonatology, Rangaraya Medical College, shown as the institutional department.
+This update applies the approved navigation order:
+1. Home
+2. Faculty & Staff
+3. Our Services
+4. Training & Resources
+5. Activities & Events
+6. Department Statistics
+7. Photo Gallery
+8. About
+9. Website Support & Voluntary Contribution
 
-## Files
-- `index.html` — homepage content
-- `styles.css` — responsive design and styling
-- `script.js` — mobile navigation and current year
-- `department-banner.png` — homepage banner image
+Files: `index.html`, `styles.css`, `script.js`, and `department-banner.png`.
 
-## Publish with GitHub Pages
-Use the `main` branch and `/ (root)` as the publishing source.
+Upload `index.html` and `styles.css` to the repository root and replace the existing files. `script.js` and `department-banner.png` are included for reference; they do not need to be replaced if unchanged.
 
-## Before public/submission use
-Verify all unit details, bed capacity, services, staffing, protocols, statistics, photographs and contact information with the SNCU in-charge and institutional authorities. Do not publish identifiable patient information or photographs without valid consent and authorisation. This website is informational and is not an emergency or medical-advice service.
+The newly added directory, activities, statistics and website-support sections are placeholders pending verified, department-approved content. No payment facility is enabled.
